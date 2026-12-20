@@ -17,7 +17,7 @@ The challenge is to see how far we can get using machinery introduced no later t
 - [Documented exceptions](EXCEPTIONS.md)
 - [Changes to the series documentation](CHANGELOG.md)
 
-The 20 December 2026 savegame snapshot contains 367 mod entries and three DLC packages. The mod list includes official ModHub links wherever the exact archive could be matched. Equipment research and individual machinery approvals will be documented as the series progresses.
+The 20 December 2026 savegame snapshot and subsequent one-for-one creator-confirmed mod replacement contain 367 mod entries and three DLC packages. All current mod entries have links to their official ModHub pages. Equipment research and individual machinery approvals will be documented as the series progresses.
 
 ## Find us
 
