@@ -1,22 +1,22 @@
 # Farming Like It's 1999 — mod list
 
-Savegame snapshot: **20 December 2026** · PC · **367 mod entries (including map and Precision Farming) + 3 DLC packages = 370 recorded entries.**
+Current selection: **20 December 2026** · PC · **367 mod entries (including map and Precision Farming) + 3 DLC packages = 370 entries.** Based on the Episode 1 savegame snapshot plus one creator-confirmed replacement.
 
-This inventory is extracted from the series' actual `careerSavegame.xml`. A listed mod may be available in the shop without being used on the farm. It is not automatic approval for the 1999 machinery challenge; see [rules](RULES.md) and [equipment exceptions](EXCEPTIONS.md).
+This inventory is based on the series' actual `careerSavegame.xml`, with the subsequent creator-confirmed replacement of Rearrange Placeables by Move Placeables Advanced. A listed mod may be available in the shop without being used on the farm. It is not automatic approval for the 1999 machinery challenge; see [rules](RULES.md) and [equipment exceptions](EXCEPTIONS.md).
 
-366 mod pages were matched against the exact savegame archive filenames on the official ModHub. The remaining entry, Rearrange Placeables, is confirmed against the in-game metadata and links to its original creator listing and the creator's official incompatible replacement, Move Placeables Advanced. The replacement is not counted as installed in this snapshot. Do not run both mods together. The versions below are the saved versions, which may differ from the latest download. Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
+All 367 entries now have official ModHub pages. The original savegame records 366 exact page matches plus the legacy Rearrange Placeables entry, which has since been removed and replaced by Move Placeables Advanced at the series creator's confirmation. Versions are taken from the savegame except the replacement's listed ModHub version (pending verification in a fresh savegame). Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
 
 For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
 ## Map (1)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | Riverbend The Aftermath | InsaneSimGuy | 1.1.0.0 | `FS25_Riverbend_The_Aftermath` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=335844&title=fs2025&lang=en) |
 
 ## Gameplay and utilities (50)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | Additional Field Info | yumi | 1.0.2.0 | `FS25_additionalFieldInfo` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=304980&title=fs2025&lang=en) |
 | Adjust Pasture Fence | Fantomas11 | 1.0.0.1 | `FS25_RebuildPastureFence` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=366968&title=fs2025&lang=en) |
@@ -46,13 +46,13 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Map Objects Hider | Achimobil | 1.2.0.3 | `FS25_MapObjectsHider` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=310506&title=fs2025&lang=en) |
 | More Animal Husbandries Possible (64) | modelleicher (Farming Agency) | 1.0.0.0 | `FS25_animalLimitIncreaser64` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303301&title=fs2025&lang=en) |
 | Move Husbandry Animals | GtX | 1.0.0.0 | `FS25_MoveHusbandryAnimals` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=334794&title=fs2025&lang=en) |
+| Move Placeables Advanced | Helfer B. | 2.4.0.0 (ModHub; pending save verification) | `FS25_MovePlaceablesAdvanced` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=359062&title=fs2025) |
 | PerfectEdge | olaf.tnt | 1.1.0.0 | `FS25_PerfectEdge` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303365&title=fs2025&lang=en) |
 | Portable Service Kit | w33zl | 1.0.0.0 | `FS25_MobileServiceKit` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309549&title=fs2025&lang=en) |
 | Precision Farming | GIANTS Software | 1.5.3.0 | `FS25_precisionFarming` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=318936&title=fs2025&lang=en) |
 | Precision Track | Lobo47 | 1.0.0.0 | `FS25_PrecisionTrack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=374157&title=fs2025&lang=en) |
 | Real Mower | kenny456 | 1.1.0.0 | `FS25_RealMower` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303281&title=fs2025&lang=en) |
 | RealClock Mod | VertexDezign and Slivicon | 1.0.0.0 | `FS25_realClock` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303705&title=fs2025&lang=en) |
-| Rearrange Placeables | Helfer B. | 1.0.0.0 | `FS25_RearrangePlaceables` | [Creator listing](https://www.kingmods.net/en/fs25/mods/72808/rearrange-placeables) · [official replacement: Move Placeables Advanced (not installed in snapshot)](https://www.farming-simulator.com/mod.php?mod_id=359062&title=fs2025) |
 | Recent Construction Refund | moji | 1.0.0.0 | `FS25_RecentConstructionRefund` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=369633&title=fs2025&lang=en) |
 | Rounder Wrapped Round Bales | OlaHaldor | 1.0.0.0 | `FS25_RounderWrappedRoundbales` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=302812&title=fs2025&lang=en) |
 | Sales Plus | Ragman2414 | 1.0.0.0 | `FS25_Sales_Plus` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=311691&title=fs2025&lang=en) |
@@ -71,7 +71,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
 ## Tractors (23)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | AGCO Allis Series 9700 | GIANTS Software | 1.0.0.0 | `FS25_agcoSeries9700` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=297743&title=fs2025&lang=en) |
 | Buehrer 6105/6135 | [WeekendFarmers]T4xs AhranModding | 1.0.0.0 | `FS25_Buehrer6105` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=313575&title=fs2025&lang=en) |
@@ -99,7 +99,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
 ## Machinery, vehicles and equipment (171)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | Agromet "Famarol" Słupsk Z211/2 | Hajstel, Rockstar | 1.0.0.0 | `FS25_AFS_Z211` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=343960&title=fs2025&lang=en) |
 | Agromet PFMZ Orkan N-225/6 | Zimov | 1.0.0.0 | `FS25_AgrometOrkanN225` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=317686&title=fs2025&lang=en) |
@@ -275,7 +275,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
 ## Animal husbandry (25)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | Beehive | GuiLaum | 1.0.0.0 | `FS25_Beehives` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=331201&title=fs2025&lang=en) |
 | Beehives Pack | Zoli708 | 1.0.0.1 | `FS25_Beehives_Pack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=304970&title=fs2025&lang=en) |
@@ -305,7 +305,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
 ## Productions (20)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | Composter | [BFM] Nightmare | 1.0.0.0 | `FS25_Biokomposter` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=341522&title=fs2025&lang=en) |
 | Composter | IllGib | 1.0.0.0 | `FS25_ManureProductionGib` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=371614&title=fs2025&lang=en) |
@@ -330,7 +330,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
 ## Buildings, storage and farm facilities (72)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | 60x80 Bale Shed | Trailer Park Farms, LegacyAg-LAC (25 Convert) | 1.0.0.0 | `FS25_60x80_BaleStorage_Crossplay` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=333033&title=fs2025&lang=en) |
 | A Small Garage With A Workshop | Czarny317 | 1.0.0.0 | `FS25_WorkShop_With_Garage` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309990&title=fs2025&lang=en) |
@@ -407,7 +407,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
 ## Other / mixed packs (5)
 
-| Mod | Creator | Saved version | Archive ID | Source |
+| Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
 | Bunker Silo Set Modular | Kastor [D-S-Agrarservice] | 1.0.0.1 | `FS25_BunkerSiloModularSet` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=304430&title=fs2025&lang=en) |
 | BunkerWallSet | Modding Association - Bäxxter | 1.0.0.1 | `FS25_bunkerWallSet` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=318550&title=fs2025&lang=en) |
