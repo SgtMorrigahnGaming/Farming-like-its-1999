@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-20 — Placeables mod replacement
+
+- Series creator confirmed removal of Rearrange Placeables and installation of Move Placeables Advanced (official ModHub ID 359062) by Helfer B.
+- Replaced the old entry in the current inventory; the total remains 367 mod entries and three DLC packages.
+- The official page lists version 2.4.0.0; the installed version and savegame activation will be checked against the next savegame snapshot.
+
+
 ## 2026-12-20 — Mod source follow-up
 
 - Confirmed the direct official ModHub page for Vence Tudo Panther 13000 (ID 354176), bringing the total to 366 exact direct ModHub matches.
