@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-20 — Mod source follow-up
+
+- Confirmed the direct official ModHub page for Vence Tudo Panther 13000 (ID 354176), bringing the total to 366 exact direct ModHub matches.
+- Documented Move Placeables Advanced (ID 359062) as Helfer B.'s official incompatible replacement for Rearrange Placeables. The original savegame entry is retained; no replacement is recorded as installed yet.
+- Both original entries' archive filenames, versions and hashes were confirmed against in-game information.
+
+
 ## 2026-12-20 — Episode 1 savegame inventory
 
 - Recorded all 370 savegame entries: 367 mod entries and three DLC packages.
