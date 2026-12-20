@@ -4,7 +4,7 @@ Savegame snapshot: **20 December 2026** · PC · **367 mod entries (including ma
 
 This inventory is extracted from the series' actual `careerSavegame.xml`. A listed mod may be available in the shop without being used on the farm. It is not automatic approval for the 1999 machinery challenge; see [rules](RULES.md) and [equipment exceptions](EXCEPTIONS.md).
 
-365 mod pages were matched against the exact savegame archive filenames on the official ModHub. Two entries (Rearrange Placeables and Vence Tudo Panther 13000) have had their creator, saved version, archive filename and file hash confirmed against in-game mod details supplied by the series creator; their links are explicitly labelled alternatives because direct ModHub pages could not be verified. The versions below are the saved versions, which may differ from the latest download. Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
+366 mod pages were matched against the exact savegame archive filenames on the official ModHub. The remaining entry, Rearrange Placeables, is confirmed against the in-game metadata and links to its original creator listing and the creator's official incompatible replacement, Move Placeables Advanced. The replacement is not counted as installed in this snapshot. Do not run both mods together. The versions below are the saved versions, which may differ from the latest download. Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
 
 For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
@@ -52,7 +52,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Precision Track | Lobo47 | 1.0.0.0 | `FS25_PrecisionTrack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=374157&title=fs2025&lang=en) |
 | Real Mower | kenny456 | 1.1.0.0 | `FS25_RealMower` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303281&title=fs2025&lang=en) |
 | RealClock Mod | VertexDezign and Slivicon | 1.0.0.0 | `FS25_realClock` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303705&title=fs2025&lang=en) |
-| Rearrange Placeables | Helfer B. | 1.0.0.0 | `FS25_RearrangePlaceables` | [Creator listing](https://www.kingmods.net/en/fs25/mods/72808/rearrange-placeables) · [listed GitHub release (not independently reachable)](https://github.com/AgriHub-fun/FS25_RearrangePlaceables/releases/tag/v1.0.0.0) |
+| Rearrange Placeables | Helfer B. | 1.0.0.0 | `FS25_RearrangePlaceables` | [Creator listing](https://www.kingmods.net/en/fs25/mods/72808/rearrange-placeables) · [official replacement: Move Placeables Advanced (not installed in snapshot)](https://www.farming-simulator.com/mod.php?mod_id=359062&title=fs2025) |
 | Recent Construction Refund | moji | 1.0.0.0 | `FS25_RecentConstructionRefund` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=369633&title=fs2025&lang=en) |
 | Rounder Wrapped Round Bales | OlaHaldor | 1.0.0.0 | `FS25_RounderWrappedRoundbales` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=302812&title=fs2025&lang=en) |
 | Sales Plus | Ragman2414 | 1.0.0.0 | `FS25_Sales_Plus` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=311691&title=fs2025&lang=en) |
@@ -268,7 +268,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Unia Roller 2.5 | Puszkap | 1.0.0.0 | `FS25_uniaRoller2_5` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=313068&title=fs2025&lang=en) |
 | Väderstad Tempo L16 | Hispano | 1.0.0.0 | `FS25_Vaderstad_Tempo_L16` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=328933&title=fs2025&lang=en) |
 | Vegniek Hunter 600 | Dutch Modding Inc | 1.0.0.0 | `FS25_vegniekHunter600` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=314898&title=fs2025&lang=en) |
-| Vence Tudo Panther 13000 | Vence Tudo and Connect Modding LTDA | 1.0.0.0 | `FS25_VenceTudo_Panther13000` | [Search ModHub (direct page pending)](https://www.farming-simulator.com/mods.php?title=fs2025&filter=search&searchMod=Vence+Tudo+Panther+13000) |
+| Vence Tudo Panther 13000 | Vence Tudo and Connect Modding LTDA | 1.0.0.0 | `FS25_VenceTudo_Panther13000` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=354176&title=fs2025) |
 | Warfama N218 | KoPi | 1.0.0.0 | `FS25_WarfamaN218` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=316912&title=fs2025&lang=en) |
 | Winch Attachment | P555_DigitalDesign | 1.0.0.0 | `FS25_WinchTool` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=332327&title=fs2025&lang=en) |
 | WM-185 Mower | Aaa modding | 1.0.0.0 | `FS25_RK_185` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=316157&title=fs2025&lang=en) |
