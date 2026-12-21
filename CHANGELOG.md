@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-21 — Starting equipment and exceptions
+
+- Recorded the International Series 200 (1974 model year), STIHL MS 261 (2010), STEMA TRIUS and unnamed fishing rod.
+- Documented the chainsaw and trailer exceptions and the fishing rod's unknown date and limited shop availability.
+- Linked historical evidence and distinguished confirmed dates from the trailer's provisional 2007 estimate.
+
+
 ## 2026-12-20 — Placeables mod replacement
 
 - Series creator confirmed removal of Rearrange Placeables and installation of Move Placeables Advanced (official ModHub ID 359062) by Helfer B.
