@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21 — STEMA historical source clarification
+
+- Confirmed that German Wikipedia reports the introduction of STEMA's three-way tipping trailer range in 2007 (described as the year after 2006).
+- Retained the distinction between the secondary-source date for the range and the exact TRIUS model's still-unverified launch date.
+
+
 ## 2026-12-21 — Starting equipment and exceptions
 
 - Recorded the International Series 200 (1974 model year), STIHL MS 261 (2010), STEMA TRIUS and unnamed fishing rod.
