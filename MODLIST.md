@@ -1,10 +1,10 @@
 # Farming Like It's 1999 — mod list
 
-Current selection: **20 December 2026** · PC · **367 mod entries (including map and Precision Farming) + 3 DLC packages = 370 entries.** Based on the Episode 1 savegame snapshot plus one creator-confirmed replacement.
+Current selection: **22 December 2026 (before Episode 3)** · PC · **370 mod entries (including map and Precision Farming) + 3 DLC packages = 373 entries.** Verified against the latest savegame snapshot.
 
-This inventory is based on the series' actual `careerSavegame.xml`, with the subsequent creator-confirmed replacement of Rearrange Placeables by Move Placeables Advanced. A listed mod may be available in the shop without being used on the farm. It is not automatic approval for the 1999 machinery challenge; see [rules](RULES.md) and [equipment exceptions](EXCEPTIONS.md).
+This inventory is based on the series' actual `careerSavegame.xml`. A listed mod may be available in the shop without being used on the farm. It is not automatic approval for the 1999 machinery challenge; see [rules](RULES.md) and [equipment exceptions](EXCEPTIONS.md).
 
-All 367 entries now have official ModHub pages. The original savegame records 366 exact page matches plus the legacy Rearrange Placeables entry, which has since been removed and replaced by Move Placeables Advanced at the series creator's confirmation. Versions are taken from the savegame except the replacement's listed ModHub version (pending verification in a fresh savegame). Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
+All 370 entries have official ModHub links. The current save confirms the replacement of Rearrange Placeables by Move Placeables Advanced. All installed versions are taken from the current savegame. Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
 
 For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
@@ -46,7 +46,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Map Objects Hider | Achimobil | 1.2.0.3 | `FS25_MapObjectsHider` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=310506&title=fs2025&lang=en) |
 | More Animal Husbandries Possible (64) | modelleicher (Farming Agency) | 1.0.0.0 | `FS25_animalLimitIncreaser64` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303301&title=fs2025&lang=en) |
 | Move Husbandry Animals | GtX | 1.0.0.0 | `FS25_MoveHusbandryAnimals` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=334794&title=fs2025&lang=en) |
-| Move Placeables Advanced | Helfer B. | 2.4.0.0 (ModHub; pending save verification) | `FS25_MovePlaceablesAdvanced` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=359062&title=fs2025) |
+| Move Placeables Advanced | Helfer B. | 2.4.0.0 | `FS25_MovePlaceablesAdvanced` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=359062&title=fs2025) |
 | PerfectEdge | olaf.tnt | 1.1.0.0 | `FS25_PerfectEdge` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=303365&title=fs2025&lang=en) |
 | Portable Service Kit | w33zl | 1.0.0.0 | `FS25_MobileServiceKit` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309549&title=fs2025&lang=en) |
 | Precision Farming | GIANTS Software | 1.5.3.0 | `FS25_precisionFarming` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=318936&title=fs2025&lang=en) |
@@ -97,7 +97,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Volvo Pack | GIANTS Software | 1.0.0.1 | `FS25_volvoPack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=315476&title=fs2025&lang=en) |
 | Zetor Crystal 16045 | [FBM] ls_oldtimer | 1.0.0.0 | `FS25_Zetor_Crystal_16045` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=355076&title=fs2025&lang=en) |
 
-## Machinery, vehicles and equipment (171)
+## Machinery, vehicles and equipment (174)
 
 | Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
@@ -153,6 +153,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | High Pressure Washer Stihl RE581 | Blacksheep Modding | 1.0.0.0 | `FS25_Stihl_RE581` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309518&title=fs2025&lang=en) |
 | Holaras Silage Pack | htModding | 1.0.0.1 | `FS25_holarasPack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=305239&title=fs2025&lang=en) |
 | Holaras Stego WR | Bb Mods, Ridiculous Dominick | 1.0.0.0 | `FS25_holarasStegoWR` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=345677&title=fs2025&lang=en) |
+| Homemade Trailer | Puszkap | 1.0.1.0 | `FS25_homemadeTrailer` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=330076&title=fs2025) |
 | Horsch Avatar 12.25 SD | roman.1707 | 1.2.0.0 | `FS25_Avatar1225SD` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=357162&title=fs2025&lang=en) |
 | Horsch Cura 24 ST | GIANTS Software | 1.0.0.0 | `FS25_horschCura24ST` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=315393&title=fs2025&lang=en) |
 | Horsch Maestro SV | Agro Tonho | 1.0.0.0 | `FS25_Horsch_Maestro` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=347261&title=fs2025&lang=en) |
@@ -198,10 +199,12 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Lizard AKM-172 1.4 | Puszkap | 1.0.0.1 | `FS25_lizard_akm_172_1_4` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=357719&title=fs2025&lang=en) |
 | Lizard C 7500 | SleutjesModding | 1.0.0.0 | `FS25_C7500` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=320947&title=fs2025&lang=en) |
 | Lizard D 14.000 | SleutjesModding | 1.0.0.0 | `FS25_D14000` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=325223&title=fs2025&lang=en) |
+| Lizard D-46/D-47 | qwertyPL, patologia__ | 1.1.0.1 | `FS25_Lizard_D47_crossplay` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=333654&title=fs2025) |
 | Lizard DupleX 627 | VuleX, IMTM | 1.0.0.0 | `FS25_Lizard_DupleX_627` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=333795&title=fs2025&lang=en) |
 | Lizard Flatbed Trailer | [NMC]T-Bone | 1.0.0.0 | `FS25_lizardFlatbedTrailer` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309049&title=fs2025&lang=en) |
 | LIZARD Forage Pickup | FluffyMods | 1.0.0.0 | `FS25_foragePickup` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=307261&title=fs2025&lang=en) |
 | Lizard Gooseneck Haymaster | AgroSketch | 1.1.0.0 | `FS25_Lizard_Haymaster` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=328515&title=fs2025&lang=en) |
+| Lizard HL Trailer | Holzs FS | 1.0.0.0 | `FS25_LizardHL_trailer` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=308051&title=fs2025) |
 | Lizard HL180 Avare | Holzs FS | 1.0.0.0 | `FS25_LizardHL180Avare` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=323702&title=fs2025&lang=en) |
 | Lizard HS-400 | Holzs FS | 1.0.0.0 | `FS25_LizardHS400` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=314226&title=fs2025&lang=en) |
 | Lizard Loader 863 With Shovel | ARM-Team | 1.0.0.0 | `FS25_Lizard863Pack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=320025&title=fs2025&lang=en) |
@@ -232,7 +235,6 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Meprozet/Rexager Liquid Manure Cistern | JMZ | 1.0.0.0 | `FS25_MeprozetManureTank` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=323321&title=fs2025&lang=en) |
 | MF 310 | Matheus_Hupalo | 1.0.0.0 | `FS25_MF310` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=311085&title=fs2025&lang=en) |
 | MF 87 | Deus_Volt | 1.0.0.0 | `FS25_MFx87` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=342323&title=fs2025&lang=en) |
-| New Holland C332 | Hispano | 1.0.0.0 | `FS25_New_Holland_C332` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=330526&title=fs2025&lang=en) |
 | New Holland Hayliner 378 | Fendt 412 | 1.0.0.0 | `FS25_NewHolland378` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=348763&title=fs2025&lang=en) |
 | Ozdoken Rotokul 620 | KRKZ-modding, Ozdoken A.S. | 1.0.0.0 | `FS25_OzdokenRotokulPack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=306017&title=fs2025&lang=en) |
 | Ozen Is Stone Collector | KRKZ-modding, Özeniş LTD. ŞTİ. | 1.0.0.0 | `FS25_OzenisStonePicker` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=314513&title=fs2025&lang=en) |
@@ -249,6 +251,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Ross More 2200G Slurry Tanker | Sully | 1.0.0.0 | `FS25_RossMore_2200G` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=310094&title=fs2025&lang=en) |
 | Schwarzmueller Tandem | WOLFex Modding | 1.0.0.1 | `FS25_SchwarzmuellerTandemForestTrailer` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309566&title=fs2025&lang=en) |
 | Screw Conveyor | Piesel | 1.0.0.1 | `FS25_ScrewConveyor` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=307441&title=fs2025&lang=en) |
+| Selfbuilt Farm Trailers | Carl-TG | 1.0.0.0 | `FS25_Selfbuilt_Farm_Trailers` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=378149&title=fs2025) |
 | Silage Additive Tank | erShaba | 1.0.0.0 | `FS25_AdditiveTank` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=307870&title=fs2025&lang=en) |
 | Skid Steer Loader 711 Pack | Blacksheep Modding | 1.0.0.1 | `FS25_MF711` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=316121&title=fs2025&lang=en) |
 | SM 1200 | ML Modding, ortin modding | 1.0.0.1 | `FS25_Lizard_SM1200` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=326651&title=fs2025&lang=en) |

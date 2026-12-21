@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-22 — Restart rules and Episode 3 inventory
+
+- Removed the first-person-only gameplay restriction. Camera perspective is a personal preference, not a challenge rule; the financial, vintage equipment and other gameplay rules remain unchanged.
+- Clarified the historical eligibility approach for generic and homemade equipment, distinguishing plausible period construction from a documented model introduction date.
+- Recorded the portable service kit as part of the actual starting equipment for the restarted series.
+- Verified the current savegame inventory: 370 mod entries (including map and Precision Farming) and three DLC packages, 373 total, with no duplicate archive IDs.
+- Removed New Holland C332 from the documented active inventory and confirmed Move Placeables Advanced is installed at version 2.4.0.0.
+- Added Homemade Trailer (1.0.1.0), Lizard D-46/D-47 (1.1.0.1), Lizard HL Trailer (1.0.0.0) and Selfbuilt Farm Trailers (1.0.0.0), with official ModHub links and historical eligibility notes.
+- Confirmed Ponge SPX 816, MF 1840 Baler and Lizard VM44 1997 are not enabled in the final snapshot. The first two are excluded on historical eligibility grounds; the VM44 is not needed for the planned farm.
+
+
 ## 2026-12-21 — STEMA historical source clarification
 
 - Confirmed that German Wikipedia reports the introduction of STEMA's three-way tipping trailer range in 2007 (described as the year after 2006).
