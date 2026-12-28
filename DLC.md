@@ -1,6 +1,6 @@
 # DLC and official add-ons
 
-Snapshot: 20 December 2026. The savegame records these three DLC packages:
+Snapshot: 28 December 2026. The latest savegame confirms the same three paid DLC packages:
 
 | DLC | Publisher | Saved version | Official information |
 |---|---|---|---|
