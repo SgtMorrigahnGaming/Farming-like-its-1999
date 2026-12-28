@@ -35,3 +35,16 @@ The dates stated for the D-46 and D-47 are attributed to the mod author, not an 
 - **Massey Ferguson MF 1840 Baler:** removed because the model postdates the 1999 cutoff.
 - **Lizard VM44 1997:** removed because it is not needed for the planned farm, rather than because of a confirmed historical incompatibility.
 - **New Holland C332:** excluded from the restart selection as too modern for the challenge.
+
+
+## Additional machinery research — 28 December 2026
+
+The following three machinery mods are present in the 28 December savegame snapshot. Their inclusion in the active mod inventory confirms availability in the save, not that any of the equipment has been purchased or used. Historical eligibility is assessed against the represented real-world models, not the FS25 mod release date.
+
+| Equipment | Real-world date / evidence | Evidence / source | Eligibility |
+| --- | --- | --- | --- |
+| John Deere 690 and John Deere 100 square balers | John Deere 690 production is documented from 1996 to 2001; the John Deere 100 was recognised as an outstanding 1997 innovation and is documented in 1998 auction listings. | [690 production years (LECTURA)](https://www.lectura-specs.com/en/model/agricultural-machinery/square-balers-john-deere/690-1023798); [1997 ASABE innovation feature for the JD 100](https://asabe.org/portals/0/apubs/resource/pdf/resource04-06jun1997ae50.pdf#page=12); [1998 JD 100 examples](https://www.tractorhouse.com/listings/auction-results/john-deere/100/large-square-balers-hay-and-forage-equipment/300081) | Eligible model lineage: both represented models predate 2000. The 690 production range extends beyond the cutoff, but its documented start is 1996. |
+| Lizard TIM PSK 4 | The PSK-4 pneumatic four-row planter design is documented in the early 1980s; a 1983 example and a 1987 example are recorded. The design was in use by 2001 for more than a decade. The exact real-world manufacturer/model represented by the fictional Lizard-branded mod is not conclusively established. | [1983 OLT PSK 4 example](https://www.polovniautomobili.com/prikljucne-masine/28696779/olt-psk-4); [1987 OLT PSK4 example](https://www.njuskalo.hr/sjetva-zetva-berba/olt-pneumatska-sijacica-psk-4-kukuruz-suncokret-oglas-18458712); [2001 study documenting PSK-4 use for more than a decade](https://baer.uni-ruse.bg/papers_v2/205_EfficiencyOfTheSeeding.pdf#page=1) | Era-compatible design; no exact model year or manufacturer attribution is claimed for the mod. |
+| Rau Unicorn 3 precision planter | Introduced in 1990 as the Kleine Unicorn 3. A contemporary model chronology documents later developments in 1992, 1993/94, 1997 and 1999. | [2002 Profi model chronology (PDF)](https://www.profi.de/dl/e/1/e/c/2/5/143584594_f08abc20d2.pdf) | Eligible — model introduced in 1990. |
+
+Official FS25 mod pages: [John Deere Balers](https://www.farming-simulator.com/mod.php?mod_id=320026&title=fs2025&lang=en) · [Lizard TIM PSK 4](https://www.farming-simulator.com/mod.php?mod_id=347878&title=fs2025&lang=en) · [Rau Unicorn 3](https://www.farming-simulator.com/mod.php?mod_id=358485&title=fs2025&lang=en).
