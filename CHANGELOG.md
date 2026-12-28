@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-28 — Updated active mod inventory and equipment research
+
+- Compared the 28 December 2026 `careerSavegame.xml` snapshot with the repository's previous 22 December inventory.
+- Updated the active inventory from 370 to 373 mod entries (including Riverbend: The Aftermath and Precision Farming), plus three paid DLC packages: 376 entries total.
+- Added Rau Unicorn 3, Lizard TIM PSK 4 and John Deere Balers, including their installed versions, creators and official ModHub links.
+- Confirmed that no previously documented mod entries were removed in this snapshot.
+- Added historical research for the three newly added machinery packs. Mod inventory inclusion is not blanket approval to purchase or use every machine; the 1999 eligibility rule remains in force.
+
+
 ## 2026-12-22 — Restart rules and Episode 3 inventory
 
 - Removed the first-person-only gameplay restriction. Camera perspective is a personal preference, not a challenge rule; the financial, vintage equipment and other gameplay rules remain unchanged.
