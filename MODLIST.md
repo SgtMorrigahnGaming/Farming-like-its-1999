@@ -1,10 +1,10 @@
 # Farming Like It's 1999 — mod list
 
-Current selection: **22 December 2026 (before Episode 3)** · PC · **370 mod entries (including map and Precision Farming) + 3 DLC packages = 373 entries.** Verified against the latest savegame snapshot.
+Current selection: **28 December 2026** · PC · **373 mod entries (including map and Precision Farming) + 3 DLC packages = 376 entries.** Verified against the `careerSavegame.xml` snapshot dated 28 December 2026.
 
 This inventory is based on the series' actual `careerSavegame.xml`. A listed mod may be available in the shop without being used on the farm. It is not automatic approval for the 1999 machinery challenge; see [rules](RULES.md) and [equipment exceptions](EXCEPTIONS.md).
 
-All 370 entries have official ModHub links. The current save confirms the replacement of Rearrange Placeables by Move Placeables Advanced. All installed versions are taken from the current savegame. Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
+All 373 mod entries have official ModHub links. The current save confirms the replacement of Rearrange Placeables by Move Placeables Advanced. All installed versions are taken from the current savegame. Categories are practical groupings, not a guarantee of the exact in-game shop category. No mod archives are redistributed.
 
 For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 
@@ -97,7 +97,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Volvo Pack | GIANTS Software | 1.0.0.1 | `FS25_volvoPack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=315476&title=fs2025&lang=en) |
 | Zetor Crystal 16045 | [FBM] ls_oldtimer | 1.0.0.0 | `FS25_Zetor_Crystal_16045` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=355076&title=fs2025&lang=en) |
 
-## Machinery, vehicles and equipment (174)
+## Machinery, vehicles and equipment (177)
 
 | Mod | Creator | Version | Archive ID | Source |
 |---|---|---|---|---|
@@ -166,6 +166,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | JCB Backhoe Loader | kenny456 | 1.0.0.0 | `FS25_JCBBackhoeLoader` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309652&title=fs2025&lang=en) |
 | JD90 Skid Steer Loader | Blacksheep Modding | 1.0.0.0 | `FS25_JD90` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=316123&title=fs2025&lang=en) |
 | John Deere 561R Premium Round Baler | Custom Modding | 1.0.0.2 | `FS25_561R` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=327684&title=fs2025&lang=en) |
+| John Deere Balers | ARM-Team | 1.0.0.0 | `FS25_JDBalers` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=320026&title=fs2025&lang=en) |
 | Joskin 3-Point-Hitch Transportbox | Blacksheep Modding | 1.0.0.0 | `FS25_3points_Joskin` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=315945&title=fs2025&lang=en) |
 | Joskin AquaTrans 7300 | privatprivat, Lumiklp411 | 1.0.0.0 | `FS25_SLMJoskinAquaTrans7300` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=311673&title=fs2025&lang=en) |
 | Joskin Betimax RDS 7500 | Lamai | 1.0.0.0 | `FS25_JoskinBetimaxRDS` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=316481&title=fs2025&lang=en) |
@@ -221,6 +222,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Lizard RT-3000 | Puszkap | 1.1.0.0 | `FS25_rt3000` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=337134&title=fs2025&lang=en) |
 | Lizard S300 Broadcast | VeteranModding | 1.0.0.0 | `FS25_lizardS300BroadcastSeeder` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=321480&title=fs2025&lang=en) |
 | LIZARD Subsoiler MT | Blacksheep Modding | 1.0.0.2 | `FS25_Lizard_MT` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=305189&title=fs2025&lang=en) |
+| Lizard TIM PSK 4 | VuleX | 1.0.0.0 | `FS25_TIM_Pneumatska` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=347878&title=fs2025&lang=en) |
 | Lizard Utili Trailer | SleutjesModding | 1.0.0.0 | `FS25_UtiliTrailer` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=305534&title=fs2025&lang=en) |
 | Lizard WS 130G | Agrogaatti | 1.0.0.2 | `FS25_lizardWS130G` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=335896&title=fs2025&lang=en) |
 | Lizard Z-240 | Puszkap | 1.1.0.1 | `FS25_lizardZ240` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=309722&title=fs2025&lang=en) |
@@ -244,6 +246,7 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Pöttinger Novacat A10 Cross Flow + 301 AM ED Pro | Despo93 | 1.0.0.0 | `FS25_poettingerMowerPack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=305126&title=fs2025&lang=en) |
 | Pöttinger Novacat Reverse Pack | ValhallaModding | 1.0.0.0 | `FS25_poettingerNovacatReversePack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=359012&title=fs2025&lang=en) |
 | Quicke Q8M | Schnibbl Modding | 1.0.0.0 | `FS25_QuickeQ8M` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=319084&title=fs2025&lang=en) |
+| Rau Unicorn 3 | Kamilos0397, MefiuFs | 1.0.0.0 | `FS25_rauUnicorn3` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=358485&title=fs2025&lang=en) |
 | Roller 2.1 | Puszkap | 1.0.0.1 | `FS25_roller2pack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=340126&title=fs2025&lang=en) |
 | Rolmako SpringExpert | JMZ | 1.0.0.1 | `FS25_Rolmako_SpringExpert` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=314107&title=fs2025&lang=en) |
 | Rolmako U436 3m Pack | JMZ | 1.0.0.0 | `FS25_RolmakoU436_3M_Pack` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=305905&title=fs2025&lang=en) |
@@ -275,7 +278,6 @@ For the three paid DLC packages and Precision Farming, see [DLC](DLC.md).
 | Warfama N218 | KoPi | 1.0.0.0 | `FS25_WarfamaN218` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=316912&title=fs2025&lang=en) |
 | Winch Attachment | P555_DigitalDesign | 1.0.0.0 | `FS25_WinchTool` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=332327&title=fs2025&lang=en) |
 | WM-185 Mower | Aaa modding | 1.0.0.0 | `FS25_RK_185` | [ModHub](https://www.farming-simulator.com/mod.php?mod_id=316157&title=fs2025&lang=en) |
-
 ## Animal husbandry (25)
 
 | Mod | Creator | Version | Archive ID | Source |
