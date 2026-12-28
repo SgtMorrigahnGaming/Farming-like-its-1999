@@ -17,7 +17,7 @@ The challenge is to see how far we can get using machinery introduced no later t
 - [Documented exceptions](EXCEPTIONS.md)
 - [Changes to the series documentation](CHANGELOG.md)
 
-The verified 22 December 2026 savegame snapshot (before Episode 3) contains 370 mod entries, including the map and Precision Farming, plus three DLC packages (373 total). All current mod entries have links to their official ModHub pages. Equipment research and individual machinery approvals will be documented as the series progresses.
+The verified 28 December 2026 savegame snapshot contains 373 mod entries, including the map and Precision Farming, plus three DLC packages (376 total). All current mod entries have links to their official ModHub pages. Equipment research and individual machinery approvals are documented separately; inclusion in the mod inventory does not automatically approve a machine for use under the 1999 cutoff.
 
 ## Find us
 
